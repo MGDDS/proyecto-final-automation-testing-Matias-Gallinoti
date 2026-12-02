@@ -22,7 +22,7 @@ def test_inventory(driver):
         logger.info("Prueba de cantidad de productos validada")
         
         assert inventory_page.obtener_nombre_primer_producto() == "Sauce Labs Backpack"
-        assert inventory_page.obtener_precio_primer_producto() == "$29.99"
+        assert inventory_page.obtener_precio_primer_producto() == "$40.99"
         logger.info("Prueba de integradad de la informacion de los productos validada")
         
         assert inventory_page.menu_visible()
