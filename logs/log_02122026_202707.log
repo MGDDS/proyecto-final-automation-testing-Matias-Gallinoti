@@ -1,0 +1,52 @@
+2026-12-02 20:27:10,509 INFO talento_tech - Iniciando prueba de login
+2026-12-02 20:27:14,290 INFO talento_tech - Pagina abierta correctamente
+2026-12-02 20:27:15,972 INFO talento_tech - Ingreso de credenciales
+2026-12-02 20:27:16,270 INFO talento_tech - Login exitoso
+2026-12-02 20:27:22,389 INFO talento_tech - Iniciando prueba de login
+2026-12-02 20:27:24,690 INFO talento_tech - Pagina abierta correctamente
+2026-12-02 20:27:25,263 INFO talento_tech - Ingreso de credenciales
+2026-12-02 20:27:25,336 ERROR talento_tech - Error durante la prueba de login
+Traceback (most recent call last):
+  File "C:\Users\MATIAS G\Desktop\Automation 2026 Entrega final\proyecto-final-automation-testing-Matias-Gallinoti\tests\test_login.py", line 26, in test_login
+    assert "Epic FACE TESTING" in error
+AssertionError: assert 'Epic FACE TESTING' in 'Epic sadface: Username and password do not match any user in this service'
+2026-12-02 20:27:36,113 INFO talento_tech - Iniciando prueba de login
+2026-12-02 20:27:39,802 INFO talento_tech - Pagina abierta correctamente
+2026-12-02 20:27:40,314 INFO talento_tech - Ingreso de credenciales
+2026-12-02 20:27:40,382 ERROR talento_tech - Error durante la prueba de login
+Traceback (most recent call last):
+  File "C:\Users\MATIAS G\Desktop\Automation 2026 Entrega final\proyecto-final-automation-testing-Matias-Gallinoti\tests\test_login.py", line 26, in test_login
+    assert "Epic FACE TESTING" in error
+AssertionError: assert 'Epic FACE TESTING' in 'Epic sadface: Username and password do not match any user in this service'
+2026-12-02 20:27:50,874 INFO talento_tech - Iniciando prueba de login
+2026-12-02 20:27:54,733 INFO talento_tech - Pagina abierta correctamente
+2026-12-02 20:27:55,352 INFO talento_tech - Ingreso de credenciales
+2026-12-02 20:27:55,418 ERROR talento_tech - Error durante la prueba de login
+Traceback (most recent call last):
+  File "C:\Users\MATIAS G\Desktop\Automation 2026 Entrega final\proyecto-final-automation-testing-Matias-Gallinoti\tests\test_login.py", line 26, in test_login
+    assert "Epic FACE TESTING" in error
+AssertionError: assert 'Epic FACE TESTING' in 'Epic sadface: Username and password do not match any user in this service'
+2026-12-02 20:28:01,335 INFO talento_tech - Iniciando prueba de login
+2026-12-02 20:28:05,243 INFO talento_tech - Pagina abierta correctamente
+2026-12-02 20:28:05,789 INFO talento_tech - Ingreso de credenciales
+2026-12-02 20:28:05,851 ERROR talento_tech - Error durante la prueba de login
+Traceback (most recent call last):
+  File "C:\Users\MATIAS G\Desktop\Automation 2026 Entrega final\proyecto-final-automation-testing-Matias-Gallinoti\tests\test_login.py", line 26, in test_login
+    assert "Epic FACE TESTING" in error
+AssertionError: assert 'Epic FACE TESTING' in 'Epic sadface: Username and password do not match any user in this service'
+2026-12-02 20:28:16,455 INFO talento_tech - Iniciando prueba de login
+2026-12-02 20:28:17,893 INFO talento_tech - Pagina abierta correctamente
+2026-12-02 20:28:18,293 INFO talento_tech - Ingreso de credenciales
+2026-12-02 20:28:18,370 ERROR talento_tech - Error durante la prueba de login
+Traceback (most recent call last):
+  File "C:\Users\MATIAS G\Desktop\Automation 2026 Entrega final\proyecto-final-automation-testing-Matias-Gallinoti\tests\test_login.py", line 26, in test_login
+    assert "Epic FACE TESTING" in error
+AssertionError: assert 'Epic FACE TESTING' in 'Epic sadface: Username and password do not match any user in this service'
+2026-12-02 20:28:29,082 INFO talento_tech - Iniciando prueba de login
+2026-12-02 20:28:32,124 INFO talento_tech - Pagina abierta correctamente
+2026-12-02 20:28:32,669 INFO talento_tech - Ingreso de credenciales
+2026-12-02 20:28:32,746 ERROR talento_tech - Error durante la prueba de login
+Traceback (most recent call last):
+  File "C:\Users\MATIAS G\Desktop\Automation 2026 Entrega final\proyecto-final-automation-testing-Matias-Gallinoti\tests\test_login.py", line 26, in test_login
+    assert "Epic FACE TESTING" in error
+AssertionError: assert 'Epic FACE TESTING' in 'Epic sadface: Username and password do not match any user in this service'
