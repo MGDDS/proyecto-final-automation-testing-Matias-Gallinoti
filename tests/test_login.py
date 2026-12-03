@@ -23,7 +23,7 @@ def test_login(driver,data):
         elif data["tipo_usuario"] == "False":
             error = login_page.obtener_mensaje_error()
             assert "Epic sad" in error
-            assert "Epic FACE TESTING" in error
+            assert "Epic sadface" in error
             logger.info("Prueba de mensaje de error valida")
     except Exception:
         logger.exception("Error durante la prueba de login")
